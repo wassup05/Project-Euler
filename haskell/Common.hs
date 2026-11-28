@@ -6,7 +6,8 @@ module Common
         factors,
         primeFactors,
         primeList,
-        isPalindrome
+        isPalindrome,
+        slice
     )
 where
 
@@ -25,3 +26,5 @@ primeFactors n = filter isPrime $ factors n
 primeList = filter isPrime (2:[3,5..])
 
 isPalindrome n = let s = show n in s == reverse s
+
+slice i len xs = take len $ drop i xs
